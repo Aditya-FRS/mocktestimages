@@ -1,0 +1,1 @@
+{"v":1,"devices":{"d94oiyob5m9":{"at":1796541520721,"days":{"2026-12-05":{"k13bvl8t_55":{"req":1,"ok":0,"fail":1,"tok":0,"rpm":1,"tpm":0,"lastErr":"HTTP 400","lastErrAt":1796541485041,"lastOkAt":0},"k17vf1zh_53":{"req":1,"ok":1,"fail":0,"tok":8,"rpm":1,"tpm":8,"lastErr":"","lastErrAt":0,"lastOkAt":1796541497521}}},"hist":{"2026-12-05":{"req":2,"ok":1,"fail":1,"tok":8}}}}}

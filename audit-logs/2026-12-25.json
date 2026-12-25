@@ -1,0 +1,1 @@
+{"events":[{"ts":"2026-12-25T18:40:36.677Z","ms":1798224036677,"user":"doraemon","role":"teacher","session":"smy3c5owbyczs","cat":"Network","action":"GET 127.0.0.1:5500","details":"FAILED: status 404, 36 ms","where":"dashboard"}]}
